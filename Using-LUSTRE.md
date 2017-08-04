@@ -1,0 +1,11 @@
+
+<h2>Hosting your projects with LUSTRE</h2>
+<p>Now that you are logged in to your account you can upload items and create collections for your projects.</p>
+
+<h3>Creating your first collection</h3>
+<p>Select the collections option from the menu on the left and select "Add a Collection". On this screen there will be two tabs, one labeled "Dublin Core" and another labeled "LUSTRE". Under each tab is a form that should be filled in with data about the project. Once you have filled in the fields under both tabs you can select public from the top right so the collection can be viewed by visitors to the site and then press the add collection button to commit the changes. You can go back to the collections page any time to modify collections you've made.</p>
+
+<h3>Adding items to your collection</h3>
+<p>Now that you have created a collection you can add your project resources to it. To do this simply select items from the menu on the left and click "Add an Item". As with the collection there are tabs labeled "Dublin Core" and "LUSTRE". Additionally there is a tab named "Files" where you can add item resources, a tab named "Tags" which can be used to add additional information to help make items easier to find and a tab named "Item Type Metadata" where you describe the type of item/s attached. Fill in the Dublin Core and LUSTRE fields as you did when creating the collection. Now go to the Files tab and click browse. This will bring up an explorer window - navigate to the resource you want to upload and select it. You can now optionally add tags to make your item easier to find in searches. In item type metadata select the most appropriate option from the drop down menu. On the right hand side select the drop down box under the collection heading and select the collection you created. You can make the item public, as with the collection, and finally click the "Add Item" button. You can repeat this step to add as many items as needed to your project collection.</p>
+
+<p>Your project should now be publicly visible on LUSTRE.</p>
